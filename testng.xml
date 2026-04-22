@@ -1,0 +1,30 @@
+
+
+<suite name="Suite">
+
+<listeners>
+<listener class-name="utilities.TestListner"/>
+ </listeners>
+
+    <test name="Tests">
+    
+			    
+			<listeners>
+			<listener class-name="utilities.TestListner"/>
+			 </listeners>
+			    
+              <groups>
+                  <run>
+                      <include name="sanity"></include>
+                  </run>
+              </groups>
+       
+        <classes>
+             <class name="tests.AddToCartTest" />
+               
+                   <class name="tests.FilterProductList_by_Price_Low_to_High" />
+                   
+                 
+        </classes> 
+    </test>
+</suite>

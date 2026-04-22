@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-27T12:59:53 IST" name="Suite" finished-at="2026-03-27T13:00:02 IST" duration-ms="8951">
+    <groups>
+      <group name="sanity">
+        <method signature="AddToCartTest.addToCartTest()[pri:0, instance:tests.AddToCartTest@56db847e]" name="addToCartTest" class="tests.AddToCartTest"/>
+        <method signature="FilterProductList_by_Price_Low_to_High.filter_with_price_Low_to_High()[pri:0, instance:tests.FilterProductList_by_Price_Low_to_High@1095f122]" name="filter_with_price_Low_to_High" class="tests.FilterProductList_by_Price_Low_to_High"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-03-27T12:59:53 IST" name="Tests" finished-at="2026-03-27T13:00:02 IST" duration-ms="8951">
+      <class name="tests.AddToCartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AddToCartTest@56db847e]" started-at="2026-03-27T12:59:53 IST" name="setup" finished-at="2026-03-27T12:59:59 IST" duration-ms="5152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addToCartTest()[pri:0, instance:tests.AddToCartTest@56db847e]" started-at="2026-03-27T12:59:59 IST" name="addToCartTest" finished-at="2026-03-27T12:59:59 IST" duration-ms="465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AddToCartTest@56db847e]" started-at="2026-03-27T12:59:59 IST" name="tearDown" finished-at="2026-03-27T12:59:59 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AddToCartTest -->
+      <class name="tests.FilterProductList_by_Price_Low_to_High">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FilterProductList_by_Price_Low_to_High@1095f122]" started-at="2026-03-27T12:59:59 IST" name="setup" finished-at="2026-03-27T13:00:02 IST" duration-ms="2627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="filter_with_price_Low_to_High()[pri:0, instance:tests.FilterProductList_by_Price_Low_to_High@1095f122]" started-at="2026-03-27T13:00:02 IST" name="filter_with_price_Low_to_High" finished-at="2026-03-27T13:00:02 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filter_with_price_Low_to_High -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FilterProductList_by_Price_Low_to_High@1095f122]" started-at="2026-03-27T13:00:02 IST" name="tearDown" finished-at="2026-03-27T13:00:02 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FilterProductList_by_Price_Low_to_High -->
+    </test> <!-- Tests -->
+  </suite> <!-- Suite -->
+</testng-results>
